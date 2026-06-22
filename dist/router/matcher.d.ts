@@ -4,11 +4,10 @@ export interface RouteMatch {
     params: Record<string, string>;
 }
 /**
- * Class RouteMatcher uses a Radix Tree to perform fast route matching.
- * It has zero knowledge of middleware.
+ * Class RouteMatcher uses a highly optimized Radix Tree (radix3) to match routes at O(1) speed.
  */
 export declare class RouteMatcher {
-    private root;
+    private routers;
     /**
      * Adds a Route to the matcher
      */
@@ -17,6 +16,4 @@ export declare class RouteMatcher {
      * Matches path and method to a Route and extracts parameters
      */
     match(method: string, path: string): RouteMatch | null;
-    private searchNode;
-    private splitPath;
 }
