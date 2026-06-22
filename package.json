@@ -8,8 +8,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsc",
-    "prepare": "tsc",
+    "build": "npx tsc",
+    "prepare": "npx tsc",
     "test": "bun test"
   },
   "dependencies": {
