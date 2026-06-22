@@ -1,0 +1,10 @@
+{
+  "name": "anjayjs-monorepo",
+  "private": true,
+  "scripts": {
+    "test": "bun test packages/framework/tests"
+  },
+  "devDependencies": {
+    "bun-types": "latest"
+  }
+}
