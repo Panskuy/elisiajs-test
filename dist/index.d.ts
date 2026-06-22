@@ -1,4 +1,4 @@
-export { Application } from "./core/application";
+export { Application, Application as anjay } from "./core/application";
 export { Lifecycle } from "./core/lifecycle";
 export { Route } from "./router/route";
 export type { RouteHandler } from "./router/route";
