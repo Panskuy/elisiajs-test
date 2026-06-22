@@ -1,7 +1,16 @@
 {
-  "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "rootDir": "."
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "outDir": "./dist",
+    "rootDir": ".",
+    "types": ["bun-types"]
   },
-  "include": ["**/*.ts"]
+  "include": ["src/**/*", "index.ts", "core/**/*", "router/**/*", "middleware/**/*", "request/**/*", "response/**/*", "context/**/*", "validation/**/*", "container/**/*", "plugins/**/*", "cli/**/*"]
 }
