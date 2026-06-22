@@ -27,6 +27,18 @@ export class Request {
         }
     }
     /**
+     * Get dynamic route path parameters
+     */
+    param(key) {
+        return this.params[key];
+    }
+    /**
+     * Get query parameter from URL
+     */
+    queryParam(key) {
+        return this.query[key];
+    }
+    /**
      * Reads and parses request body based on Content-Type header
      */
     async body() {

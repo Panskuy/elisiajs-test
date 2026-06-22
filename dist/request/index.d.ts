@@ -11,6 +11,14 @@ export declare class Request {
     params: Record<string, string>;
     constructor(rawRequest: globalThis.Request, params?: Record<string, string>);
     /**
+     * Get dynamic route path parameters
+     */
+    param(key: string): string | undefined;
+    /**
+     * Get query parameter from URL
+     */
+    queryParam(key: string): string | undefined;
+    /**
      * Reads and parses request body based on Content-Type header
      */
     body<T = any>(): Promise<T | null>;
